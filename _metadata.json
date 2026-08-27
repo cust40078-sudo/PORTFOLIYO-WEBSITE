@@ -1,0 +1,82 @@
+{
+  "hash": "73220330",
+  "configHash": "27c40cc7",
+  "lockfileHash": "c9c37e3b",
+  "browserHash": "94ffadf3",
+  "optimized": {
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "b9903694",
+      "needsInterop": false
+    },
+    "framer-motion/m": {
+      "src": "../../framer-motion/dist/es/m.mjs",
+      "file": "framer-motion_m.js",
+      "fileHash": "55bcf72a",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "3854e7c9",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "cd0c7894",
+      "needsInterop": true
+    },
+    "react-helmet-async": {
+      "src": "../../react-helmet-async/lib/index.esm.js",
+      "file": "react-helmet-async.js",
+      "fileHash": "e1813c6d",
+      "needsInterop": false
+    },
+    "react-icons/fi": {
+      "src": "../../react-icons/fi/index.mjs",
+      "file": "react-icons_fi.js",
+      "fileHash": "4b2c607b",
+      "needsInterop": false
+    },
+    "react-icons/hi": {
+      "src": "../../react-icons/hi/index.mjs",
+      "file": "react-icons_hi.js",
+      "fileHash": "31abbaaf",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "d819771a",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "ba90f342",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "aded074b",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "iconBase-CSwfS6Mr": {
+      "file": "iconBase-CSwfS6Mr.js",
+      "isDynamicEntry": false
+    },
+    "motion-2ahO27ge": {
+      "file": "motion-2ahO27ge.js",
+      "isDynamicEntry": false
+    },
+    "rolldown-runtime-DC62tzP2": {
+      "file": "rolldown-runtime-DC62tzP2.js",
+      "isDynamicEntry": false
+    }
+  }
+}
